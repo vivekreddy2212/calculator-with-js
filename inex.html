@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>simple calculator</title>
+    </head>
+    <body>
+        <h2> simple calci</h2>
+        <input type="number" id="num1" placeholder="enter your first num">
+        <br><br>
+        <input type="number" id="num2" placeholder="enter your second num">
+        <br><br>
+        <button onclick="add()">add</button>
+        <button onclick="sub()">sub</button>
+        <button onclick="mul()">mul</button>
+        <button onclick="div()">div</button>
+         <h3>Result: <div id="result"></div></h3>
+        <script>
+            function add(){
+                let x = parseFloat(document.getElementById("num1").value);
+                let y = parseFloat(document.getElementById("num2").value);
+                document.getElementById("result").innerText = x + y;
+            }
+             function sub(){
+                let x = parseFloat(document.getElementById("num1").value);
+                let y = parseFloat(document.getElementById("num2").value);
+                document.getElementById("result").innerText = x - y;
+            }
+             function mul(){
+                let x = parseFloat(document.getElementById("num1").value);
+                let y = parseFloat(document.getElementById("num2").value);
+                document.getElementById("result").innerText = x * y;
+            }
+             function div(){
+                let x = parseFloat(document.getElementById("num1").value);
+                let y = parseFloat(document.getElementById("num2").value);
+                if(y===0){
+                    document.getElementById("result").innerText="cant divide";
+                }
+                else{
+                    
+                
+                document.getElementById("result").innerText = x / y;
+            }
+        }
+        </script>
+
+    </body>
+    
+</html>
